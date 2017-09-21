@@ -1,0 +1,1 @@
+# Nilecoin Wallet for PC
